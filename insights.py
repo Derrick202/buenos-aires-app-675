@@ -1,6 +1,5 @@
 """
 "Ask the data": answers to common questions, calculated directly from the listings.
-This is rule-based (no external AI): each question maps to a calculation.
 """
 from __future__ import annotations
 
